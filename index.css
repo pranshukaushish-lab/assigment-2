@@ -1,0 +1,198 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Basic Styling */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #f4f7fb;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    position: relative;
+}
+
+/* Navigation */
+nav {
+    background-color: #2563eb;
+    text-align: center;
+    padding: 15px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #1e40af;
+    border-radius: 5px;
+}
+
+/* Main Sections */
+.section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 25px;
+    width: 85%;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    position: static;
+}
+
+h2 {
+    color: #2563eb;
+}
+
+/* Profile Image */
+#about img {
+    border-radius: 50%;
+    border: 4px solid #2563eb;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+/* Projects */
+#projects li {
+    padding: 8px;
+}
+
+/* Skills Table */
+table {
+    width: 70%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #2563eb;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 12px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #e8f0fe;
+}
+
+/* Contact Form */
+form {
+    width: 70%;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+/* Button */
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1e40af;
+}
+
+/* Horizontal Line */
+hr {
+    width: 85%;
+    border: 1px solid #ddd;
+}
+
+/* Footer */
+footer {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Back to Top Button */
+.top-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* Hover Effect */
+.top-button:hover {
+    background-color: #1e40af;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    .section {
+        width: 95%;
+    }
+
+    nav a {
+        display: inline-block;
+        padding: 8px;
+    }
+
+    table, form {
+        width: 100%;
+    }
+}
+header {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    background-color: orange;
+    padding: 5px 12px;
+    border-radius: 5px;
+}
+header h1 {
+    position: relative;
+}
